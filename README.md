@@ -12,7 +12,7 @@ Find all my socials below 👇
 [oscars Calc](https://github.com/oscar-054/oscars-Calc): a little always-on-top overlay for Windows that helps with 6-ball puzzle codes in Apeirophobia.
 
 Profiles, history, overlay presets and a built-in update checker
-Comes with a proper installer, so it shows up in Settings → Apps like any normal app
+There's an optional installer, so it shows up in Settings → Apps
 
 [Download the latest version](https://github.com/oscar-054/Update-Checker/releases/latest)      
 
